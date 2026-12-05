@@ -167,7 +167,7 @@ build/app/outputs/flutter-apk/app-release.apk
 [dark mood](Screenshots/dark.JPG)
 
 
-**Demo Video:** Add your 2–3 minute project demonstration link here after recording.
+**Demo Video:** https://drive.google.com/file/d/1CPena7mDhiy0s7egXy7dPkRn2AslARL6/view?usp=sharing
 
 ---
 
