@@ -1,0 +1,39 @@
+
+name: shopease
+description: ShopEase Flutter e-commerce application built with BLoC and Clean Architecture.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  dio: ^5.8.0+1
+  get_it: ^8.0.3
+  go_router: ^15.1.2
+  hive_flutter: ^1.1.0
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  carousel_slider: ^5.0.0
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.4
+  uuid: ^4.5.1
+  intl: ^0.20.2
+
+  flutter_stripe: ^15.0.0
+  material_ui: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
