@@ -162,15 +162,15 @@ build/app/outputs/flutter-apk/app-release.apk
 
 ---
 
-## Screenshots 
-##Light mood
+
+## Light mood
 [ligh mood](Screenshots/light.JPG)
 
-##Dark mood
+## Dark mood
 
 [dark mood](Screenshots/dark.JPG)
 
-##demo vedio
+## demo vedio
 **Demo Video:** https://drive.google.com/file/d/1CPena7mDhiy0s7egXy7dPkRn2AslARL6/view?usp=sharing
 
 ---
